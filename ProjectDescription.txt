@@ -1,0 +1,26 @@
+Team Name: Zoomers
+
+
+Github: https://github.com/CSE370HCI/zoomers
+
+
+Trello: https://trello.com/b/ltoUG1mg/zoomers
+
+
+Alternate Dispute Resolution Approach: If we are unable to resolve a dispute through standard means, we will utilize the website https://wheeldecide.com/ to create a spinner . Spinners can have many options, to cover many possible resolutions, and the results are decided by the website, at random. 
+
+
+Project Description: 
+Our "Dystopian Reddit" project transforms the barebones social media page into a functional and engaging online community. Users gain "karma" points through posting and participating on the site, which they can spend to interact with public posts to boost or hinder them. This adds an intriguing layer of strategy to users' interactions, where savvy users can manipulate content feeds.
+The platform incorporates a daily login bonus system, encouraging regular participation, and a karma score system with associated titles, allowing users to showcase their standing within the community. 
+Another possible feature is gambling which adds an element of risk and excitement, allowing users to take chances with their points for post interactions and other rewards. 
+
+
+
+
+Typical User:
+A typical user is a social media savvy individual who seeks a dynamic and unpredictable online social experience. 
+This user is likely well-versed in navigating traditional social media platforms and is drawn to the unique karma system and interactions that our project offers.
+They engage making posts to genereate interaction & karma points, which are then used to boost or hinder public posts, carefully considering the potential risks and rewards. 
+Their interactions are shaped by a desire for both challenge and excitement, as they may dabble in the platform's gambling feature, embracing the uncertainty and potential gains.
+The user is also (hopefully) mindful of maintaining a positive online presence, as they understand the consequences of negative actions may backfire, adding an intriguing layer of strategy to their engagement on the platform.

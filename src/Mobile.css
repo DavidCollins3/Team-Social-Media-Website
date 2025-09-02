@@ -1,0 +1,233 @@
+/* mobile specific css overrides */
+@media (max-width: 900px) {
+  .teamProfileContainer {
+    padding-top: 20%;
+    padding-right: 6%;
+    display: inline;
+    justify-content: center;
+    align-items: center;
+    float: center;
+    display: block;
+
+    /* background-color: #000; */
+  }
+
+  .posts {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+  }
+
+  .postTextarea {
+    width: 90%;
+    height: 70px;
+    padding: 10px;
+  }
+
+  .commentTextarea {
+    width: 90%;
+    height: 70px;
+    font-size: 16px;
+  }
+
+  .postbody {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    color: var(--fontColor);
+  }
+
+  .sidenav {
+    width: 100%;
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    height: auto;
+
+    display: block;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+  .teamProfile {
+    /* width: 90%; */
+    padding: 5%;
+    margin: 5%;
+    width: auto;
+    height: auto;
+  }
+  li {
+    float: left;
+    padding-left: 3%;
+  }
+  .buttonContainer {
+    height: 10%;
+    margin-left: 0;
+  }
+  .mainPostFeedDiv {
+    width: 90%;
+  }
+  .friends-icons-container{
+    margin-top: 100px;
+    flex-direction: row;
+    margin-left: -300px;
+    margin-bottom: -20px;
+  }
+  .friends-list-container{
+    flex-direction: row;
+  }
+  .friend_image_resize{
+    width: 200px;
+    height: 200px;
+    margin-top: -75px;
+  }
+  .userlist{
+    text-align: center;
+    width: 80%;
+    margin-left: -30px;
+  }
+  .realign_friend_name{
+    width: 90%;
+  }
+
+  .loginDiv {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .loginContainer {
+    max-width: 100%;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .styleGuideContainer {
+    width: 90%;
+    grid-template-areas:
+      "styleGuideHeader"
+      "styleGuideComponent1"
+      "styleGuideComponent2"
+      "styleLayoutTab"
+      "styleGuideComponent5 "
+      "styleGuideComponent6"
+      "styleGuideComponent3"
+      "styleGuideComponent4"
+      "styleGuideComponent7"
+      "styleGuideComponent8"
+      "styleGuideComponent9"
+      "styleGuideComponent10"
+      "styleGuideComponent11"
+      "styleGuideComponent12";
+  }
+
+  .postHeader {
+    position: relative;
+    width: 100%;
+    align-items: center;
+    /* padding-bottom: 40px; */
+  }
+
+  .editicon {
+    width: 17px;
+    cursor: pointer;
+    margin-right: 5px;
+  }
+
+  .icon {
+    width: 20px;
+  }
+
+  .userProfileImageContainer{
+    background: var(--textboxImageColor);
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 5px 10px 20px #0000003b;
+    width: 80%;
+    height: 50vh;
+    padding: 4%;
+    margin: 1%
+  }
+
+  .userProfileImage{
+    object-fit: cover;
+    height: 25vh;
+    width: 25vh;
+    border-radius: 100%;
+    box-shadow: 5px 10px 20px #0000003b;
+    margin-top: 0%;
+    margin-left: 25%;
+    border: 5px solid #ffffff;
+  }
+
+  .centerText{
+    display: block;
+    margin-left: 25%;
+    margin-right: auto;
+    width: 50%;
+    margin-top: -5%;
+    font-size: large;
+  }
+
+  .centerText2{
+    display: block;
+    margin-left: 25%;
+    margin-right: auto;
+    width: 50%;
+    margin-top: -7.5%;
+    font-size: small;
+  }
+  .friend_text_resize_bigger{
+    font-size: medium;
+    font-weight: bold;
+  }
+  .sendBtn{
+    width: 75px;
+    height: 50px;
+    margin-right: -50px;
+  }
+  .chat__footer{
+    width: 250px;
+
+  }
+  .message{
+    margin-left: -30px;
+    width: 220px;
+  }
+  .message__container{
+    margin-left: -20px;
+  }
+
+
+
+  .userProfile{
+    /*background: var(--textboxImageColor);*/
+    /*text-align: left;*/
+    /*border-radius: 5px;*/
+    /*box-shadow: 5px 10px 20px #0000003b;*/
+    width: 80%;
+    height: 30vh;
+    padding: 4%;
+    margin: 1%;
+    overflow-y: auto;
+  }
+
+  .SettingContainer{
+    height: 25vh;
+  }
+
+  .texture_buttonGreen {
+    font-weight: bold;
+    font-size: small;
+  }
+
+  .confirm-modal-content {
+    margin-top: 30%;
+  }
+
+}

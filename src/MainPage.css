@@ -1,0 +1,445 @@
+:root {
+  --deletePostGradient: linear-gradient(
+    135deg,
+    rgb(15, 10, 62) 0%,
+    rgba(34, 34, 35, 1) 100%
+  );
+  --privatePostGradient: linear-gradient(
+    135deg,
+    rgb(50, 49, 59) 0%,
+    rgba(34, 34, 35, 1) 100%
+  );
+  --messagePostGradient: linear-gradient(
+    135deg,
+    rgb(31, 26, 74) 0%,
+    rgb(51, 51, 56) 100%
+  );
+  --textboxImageColorEdit: linear-gradient(
+    25deg,
+    hsla(248, 5%, 29%, 0.753) 0%,
+    hsla(236, 12%, 28%, 0.672) 50%,
+    hsla(228, 23%, 25%, 0.668) 100%
+  );
+  --textboxImageColorDisabled: linear-gradient(
+    25deg,
+    hsla(249, 6%, 23%, 0.753) 0%,
+    hsla(236, 13%, 21%, 0.672) 50%,
+    hsla(227, 24%, 19%, 0.668) 100%
+  );
+  --greenEditButtonSelected: #3ebe6d;
+}
+
+.post-interaction-div {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.button {
+  position: relative;
+  padding: 10px 20px;
+  background-color: #00000000;
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  border-radius: 15px;
+}
+
+.postNumber {
+  margin-left: 5px;
+}
+
+.contentDiv {
+  font-size: 14px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.customHr {
+  border: none;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.39);
+  width: 100%;
+}
+
+.icon {
+  width: 25px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.iconAB {
+  width: auto;
+  cursor: pointer;
+  margin-right: 5px;
+  font-weight: bold;
+}
+
+.editicon {
+  width: 22px;
+  cursor: pointer;
+  padding-top: 10px;
+}
+
+
+.trashicon {
+  width: 22px;
+  cursor: pointer;
+  margin-right: 5px;
+  padding-left: 10px;
+  padding-top: 10px;
+}
+
+.fire {
+  background-image: linear-gradient(to bottom right, #f35531, #caa341);
+  padding: 10px;
+  border-radius: 10px;
+  transition: transform 0.4s ease-in-out;
+}
+
+@keyframes shake {
+  0% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(7deg);
+  }
+  50% {
+    transform: rotate(-7deg);
+  }
+  75% {
+    transform: rotate(3deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.fire:hover {
+  animation-name: shake;
+  animation-duration: 0.4s;
+  animation-timing-function: ease-out;
+}
+
+.verticalSpace {
+  padding-top: 80px;
+}
+
+.profilePicImage {
+  object-fit: cover;
+  border-radius: 100%;
+  box-shadow: 5px 10px 20px #0000003b;
+  width: 50px;
+  height: 50px;
+  max-width: 50px;
+  margin-right: 10px;
+  background-color: #50509a;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.postHeader {
+  position: relative;
+  width: 100%;
+  align-items: center;
+}
+
+.postTextarea {
+  width: 100%;
+  height: 150px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 15px;
+  resize: none;
+  background: var(--textboxImageColor);
+  color: var(--fontColor);
+}
+
+.postTextarea:disabled {
+  width: 100%;
+  height: auto;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 15px;
+  resize: none;
+  background: var(--textboxImageColorDisabled) ;
+  color: var(--fontColor);
+}
+
+
+.postTextareaEdit {
+  width: 90%;
+  height: 100px;
+  margin: 10px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 15px;
+  resize: none;
+  background: var(--textboxImageColorEdit);
+  color: var(--fontColor);
+}
+
+.commentTextarea {
+  width: 95%;
+  height: 100px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 10px;
+  resize: none;
+  background: var(--commentboxColor);
+  color: var(--fontColor);
+}
+
+.submitButton {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: var(--lightBlueButton);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submitButton:disabled {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #5a5a5e;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submitButton:hover:enabled {
+  background-color: var(--lightBlueSelected);
+}
+
+.mainPostFeedDiv {
+  width: 60%;
+}
+.mainPostFeedDiv h2 {
+  color: #e9e9ea;
+  margin: 5px;
+}
+.mainPostFeedDiv h3 {
+  color: #d2d2d7;
+  margin: 5px;
+  font-weight: normal;
+  font-size: 28px;
+}
+.mainPostFeedDiv h1 {
+  margin-bottom: 1px;
+}
+
+.deletePopup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: #160f3842;
+  z-index: 100000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.deleteAccountPopup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: #b11b1e42;
+  z-index: 100000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.deletePopupInner {
+  margin:10px;
+  position: relative;
+  text-align: center;
+  padding: 30px;
+  width: 100%;
+  max-width: 640px;
+  background-color: var(--deletePostGradient);
+  background: var(--deletePostGradient);
+  border-radius: 10px;
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.435);
+}
+
+.deletePopupInner p {
+  color: #c3c3cc;
+  padding: 7px;
+  font-size: 15px;
+}
+
+.deletePopupInner i {
+  color: #fffefe;
+  text-shadow: rgba(205, 195, 213, 0.748) 1px 0 4px;
+}
+
+.deletePopupInner h2 {
+  font-size: 30px;
+  text-shadow: rgba(205, 195, 213, 0.748) 1px 0 4px;
+}
+
+.deleteButtonRed {
+  font-size: 16px;
+  cursor: pointer;
+  /* width:20%; */
+  background-color: var(--redButton);
+  outline: none;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 5px;
+  color: white;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.435);
+}
+
+.deleteButtonRed:disabled {
+  background-color: #4342448b;
+}
+
+.deleteButtonRed:disabled:hover {
+  background-color: #4342448b;
+}
+
+.deleteButtonGreen {
+  font-size: 16px;
+  cursor: pointer;
+  /* width:20%; */
+  background-color: #6463698b;
+  outline: none;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 5px;
+  color: white;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.435);
+}
+
+.deleteButtonGreen:hover,
+.deleteButtonGreen:focus {
+  background-color: var(--greenButtonSelected);
+}
+.deleteButtonRed:hover,
+.deleteButtonRed:focus {
+  background-color: #bf473a;
+}
+
+.editButtonGreen {
+  font-size: 16px;
+  cursor: pointer;
+  /* width:20%; */
+  background-color: var(--greenButton);
+  outline: none;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 5px;
+  color: white;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.435);
+}
+
+.editButtonGreen:hover,
+.editButtonGreen:focus {
+  background-color: var(--greenEditButtonSelected);
+}
+
+.postsMessage {
+  text-align: center;
+  background: var(--textboxImageColor);
+  border-radius: 20px;
+  padding: 30px;
+  margin: 10px;
+  width: 80%;
+  font-size: 20px;
+}
+
+.friendsFilterButton {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #50509a;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.friendsFilterButton:hover {
+  background-color: #342e67;
+}
+
+.friendsFilterButtonSelected {
+  background-color: #3b3470;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.friendsFilterButtonSelected:hover {
+  background-color: #342e67;
+}
+
+.iconError {
+  width: 25px;
+  margin-right: 5px;
+}
+
+.navbarSpacingDiv {
+  margin-top: 100px;
+}
+
+.navbarSpacingDiv p {
+  color: #e6e3e3;
+}
+
+.privateDiv {
+  position: relative;
+  text-align: center;
+  padding: 20px;
+  width: auto;
+  margin-top: 20px;
+  /* max-width: 640px; */
+  background-color: var(--textboxImageColorEdit);
+  background: var(--textboxImageColorEdit);
+  border-radius: 20px;
+  font-size: 20px;
+  color: #e2e2e2;
+}
+
+.privateDiv a {
+  color: #8a82c6;
+}
+
+.privateDiv a:visited {
+  color: #7b71bb;
+}
+
+.input_settings_account {
+  box-sizing: border-box;
+  background-color: var(--textboxColor);
+  color: var(--fontColor);
+  /* width: 15%; */
+  padding: 10px;
+  border: 1px solid var(--textboxColor);
+  border-radius: 4px;
+  margin: 5px;
+  /* margin-bottom: 20px; */
+  /* margin-right: 20px; */
+}
